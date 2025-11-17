@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Sample Flood Zone" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-95.410, 29.760],
+            [-95.350, 29.760],
+            [-95.350, 29.810],
+            [-95.410, 29.810],
+            [-95.410, 29.760]
+          ]
+        ]
+      }
+    }
+  ]
+}
